@@ -1,15 +1,16 @@
 /*
 
-米(米的缩写))主题
-【2024维基百科主题]
-由氧氨酸产生
+  M. O. X.  Theme
+  [2024 Wikidot Theme]
+  Created by OxygenNine
+  后室版本 由 xiaojiasi 改了几个字
 
 */
 
 
-@导入url('https://fonts.font.im/css？family=Noto+Sans+SC:400，700氧气+单声道:500,700');
+@import url('https://fonts.font.im/css?family=Noto+Sans+SC:400,700 Oxygen+Mono Raleway:500,700');
 
-@导入URL(' https://cdnjs .云层耀斑com/Ajax/libs/font-awesome/5 .14 .0/CSS/font牛逼。量滴CSS’)；
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/fontawesome.min.css');
 
 
 
@@ -17,13 +18,13 @@
 
 :root {
 
--混合氧化物-主题-颜色:# 3d 5驾驶室；
--混合氧化物-主题-深色-颜色:# 354f96
--混合氧化物-主题-灯光-颜色:# 3b 69 e 4；
--MOX-BG-color:# FAFAFA；
--MOX-text-color:# 141414；
+    --mox-theme-color: #3d5cab;
+    --mox-theme-dark-color: #354f96;
+    --mox-theme-light-color: #3b69e4;
+    --mox-bg-color: #FAFAFA;
+    --mox-text-color: #141414;
 
--MOX-layer-dark-1:# 262626；
+    --mox-layer-dark-1: #262626;
     --mox-layer-dark-2: #404040;
     --mox-layer-dark-3: #595959;
 
@@ -36,9 +37,9 @@
     --mox-accept-color: #37b55d;
     --mox-alter-color: #df880a;
     
-    --mox-header-title: "SCP基金会";
-    --mox-header-subtitle: "控制，收容，保护";
-    --mox-header-logo: url('https://oxygennine.wdfiles.com/local--files/system:files/scp-logo-small-black.svg');
+    --mox-header-title: "THE BACKROOMS";
+    --mox-header-subtitle: "你曾经来过这里";
+    --mox-header-logo: url('http://backrooms-wiki.wikidot.com/local--files/component:theme/logo.svg');
 
     --mox-page-width: 75vw;
     --mox-header-height: 3rem;
@@ -97,45 +98,45 @@ div#skrollr-body {
     left: 0px;
     top: 0px;
     width: 100%;
-grid-gap:0px 0px；
-填充:0；
-对齐-项目:开始；
-对齐-内容:空间-均匀；
-列间距:0；
-align-content:space-between；
+    grid-gap: 0px 0px;
+    padding: 0;
+    align-items: start;
+    justify-content: space-evenly;
+    column-gap: 0;
+    align-content: space-between;
 }
  
-#标题h1 {
-边距:0；
-网格面积:无；
-显示:内容；
-height:var(-MOX-header-height)；
-宽度:适合-内容；
-左:calc(var(-MOX-header-height)* 0.05)；
-位置:相对；
+#header h1 {
+    margin: 0;
+    grid-area: none;
+    display: contents;
+    height: var(--mox-header-height);
+    width: fit-content;
+    left: calc(var(--mox-header-height)* 0.05);
+    position: relative;
 }
 
-#标题h1 a {
-显示:块；
-位置:相对；
-宽度:适合-内容；
-height:var(-MOX-header-height)；
-显示:内容；
+#header h1 a {
+    display: block;
+    position: relative;
+    width: fit-content;
+    height: var(--mox-header-height);
+    display: contents;
 }
  
-#标题h1 a span {
-字体大小:0；
-网格-区域:标题；
-显示器:flex
-align-items:flex-start；
-伸缩方向:列；
-justify-content:居中；
-height:var(-MOX-header-height)；
+#header h1 a span {
+    font-size: 0;
+    grid-area: title;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    height: var(--mox-header-height);
 }
  
-#标题h2 {
-边距:0；
-填充:0；
+#header h2 {
+    margin: 0;
+    padding: 0;
     grid-area: title;
     display: block;
     transform: translateY(1rem);
@@ -1598,38 +1599,38 @@ a#print-button, a#rename-move-button, a#delete-button {
     display: flex
 ;
     justify-content: space-around;
-背景:透明；
+    background: transparent;
 }
 
-。网站-工具箱。页面-选项-底部ul {
-显示:内容；
-list-style-type:无；
+.site-tools-box .page-options-bottom ul {
+    display: contents;
+    list-style-type: none;
 }
 
-#主要内容。网站-工具箱。页面-选项-底部ul li {
-显示:内容；
+#main-content .site-tools-box .page-options-bottom ul li {
+    display: contents;
 }
 
-#主要内容。网站-工具箱。页面-选项-底部ul阿利{
-显示:块；
-宽度:100%；
-身高:2雷姆；
-文本对齐:居中；
-行高:2雷姆；
+#main-content .site-tools-box .page-options-bottom ul li a {
+    display: block;
+    width: 100%;
+    height: 2rem;
+    text-align: center;
+    line-height: 2rem;
 }
  
-#主要内容。页面-选项-底部a {
-边距:0px 0px
-字体大小:100%；
-填充:0；
-背景:var(-MOX-layer-light-1)；
-颜色:var( - mox-layer-dark-3)！重要；
-box-shadow:inset 0px 0 rem 0px 0px var(-MOX-theme-color)！重要；
-填充:0.1rem 0rem！重要；
-保证金:0rem 0rem！重要；
-边框顶部:无；
-border-left:无；
-右边界:无；
+#main-content .page-options-bottom a {
+    margin: 0px 0px;
+    font-size: 100%;
+    padding: 0;
+    background: var(--mox-layer-light-1);
+    color: var(--mox-layer-dark-3) !important;
+    box-shadow: inset 0px 0rem 0px 0px var(--mox-theme-color) !important;
+    padding: 0.1rem 0rem !important;
+    margin: 0rem 0rem !important;
+    border-top: none;
+    border-left: none;
+    border-right: none;
     border-bottom: solid 0.1rem var(--mox-layer-light-2);
     transition: all var(--mox-anim-duration) !important;
 }
@@ -1652,36 +1653,36 @@ border-left:无；
     padding: 1rem;
     clear: both;
     overflow: hidden;
-背景:var(-MOX-layer-dark-1)；
-颜色:var(-MOX-层-光-3)；
+    background: var(--mox-layer-dark-1);
+    color: var(--mox-layer-light-3);
 }
  
-#页脚a:悬停{
-颜色:var(-MOX-主题-灯光-颜色)；
-文字-装饰:无；
-背景:无；
+#footer a:hover {
+    color: var(--mox-theme-light-color);
+    text-decoration: none;
+    background: none;
 }
 
-div #页脚::before {
-内容:var(-MOX-header-title)；
-显示:块；
-位置:相对；
-边距:1红色自动；
-宽度:80%；
-身高:4雷姆；
-背景-图像:var(-MOX-header-logo)；
-过滤器:反转(1)；
-背景-重复:不重复；
-背景-大小:包含；
-背景-位置:中心；
-背景-来源:内容框；
-文本对齐:居中；
-行高:10雷姆；
-font-size:1 rem；
-字体粗细:加粗；
-底部填充:1个；
-颜色:var(-MOX-层-暗-3)；
-font-family:var(-MOX-ui-font)；
+div#footer::before {
+    content: var(--mox-header-title);
+    display: block;
+    position: relative;
+    margin: 1rem auto;
+    width: 80%;
+    height: 4rem;
+    background-image: var(--mox-header-logo);
+    filter: invert(1);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-origin: content-box;
+    text-align: center;
+    line-height: 10rem;
+    font-size: 1rem;
+    font-weight: bolder;
+    padding-bottom: 1rem;
+    color: var(--mox-layer-dark-3);
+    font-family: var(--mox-ui-font);
 }
  
 #license-area {
@@ -2510,58 +2511,58 @@ table.page-history {
     font-family: var(--mox-ui-font);
     background: var(--mox-layer-dark-2);
     color: var(--mox-layer-light-1);
-填充:0.3雷姆0.5雷姆；
-显示:内嵌-块；
-字体大小:1.1红色；
-位置:相对；
+    padding: 0.3rem 0.5rem;
+    display: inline-block;
+    font-size: 1.1rem;
+    position: relative;
 }
 
-。脚注。f-航向，。方程式。电子航向。参考。r-标题{
-字体粗细:粗体；
-font-family:var(-MOX-ui-font)；
-背景:var(-MOX-layer-dark-2)；
-颜色:var(-MOX-layer-light-1)；
-填充:0.3雷姆0.5雷姆；
-显示:内嵌-块；
-字体大小:1.1红色；
-位置:相对；
+.footnote .f-heading, .equation .e-heading, .reference .r-heading {
+    font-weight: bold;
+    font-family: var(--mox-ui-font);
+    background: var(--mox-layer-dark-2);
+    color: var(--mox-layer-light-1);
+    padding: 0.3rem 0.5rem;
+    display: inline-block;
+    font-size: 1.1rem;
+    position: relative;
 }
 
-。页脚{
-字体大小:0.5雷姆！重要；
-颜色:var(-MOX-层-光-3)；
-font-family:var(-MOX-ui-font)；
+.f-footer {
+    font-size: 0.5rem !important;
+    color: var(--mox-layer-light-3);
+    font-family: var(--mox-ui-font);
 }
 
 /* Even Better Footnotes by AgentFS */
 
 div.hovertip {
-边框半径:0；
-框大小:边框-框；
-背景色:var( - mox-layer-light-1)！重要；
-边框:无！重要；
-颜色:var(-MOX-text-color)；
-填充:1em
-宽度：最小(25em，30em)！重要；
-顶:初始！重要；
-左:初始！重要；
-位置:固定！重要；
-显示:屏蔽！重要；
-底部:2em
-右:-26em；
-转场:右. 45s三次贝塞尔曲线(. 6，. 18，. 27，. 88)；
-过渡延迟:var(-MOX-anim-duration)；
-z指数:29；
+    border-radius: 0;
+    box-sizing: border-box;
+    background-color: var(--mox-layer-light-1)!important;
+    border: none!important;
+    color: var(--mox-text-color);
+    padding: 1em;
+    width: min(25em, 30em)!important;
+    top: initial!important;
+    left: initial!important;
+    position: fixed!important;
+    display: block!important;
+    bottom: 2em;
+    right: -26em;
+    transition: right .45s cubic-bezier(.6,.18,.27,.88);
+    transition-delay: var(--mox-anim-duration);
+    z-index: 29;
 }
-div . hover tip:not(:has(div[class * = "-heading "]){
-border-bottom:var(-MOX-layer-dark-1)0.25 em实心！重要；
+div.hovertip:not(:has(div[class*="-heading"])) {
+    border-bottom: var(--mox-layer-dark-1) 0.25em solid !important;
 }
-div.hovertip::before
-内容:“”；
-显示:块；
-背景色:var(-MOX-layer-dark-1)；
-高度:0.25em
-宽度:100%；
+div.hovertip::before {
+    content: "";
+    display: block;
+    background-color: var(--mox-layer-dark-1);
+    height: 0.25em;
+    width: 100%;
     position: absolute;
     left: 0;
     top: -0.125em;
@@ -2958,11 +2959,11 @@ a.btn[onclick*="togglePostFold"] {
         justify-content: flex-start;
     }
 
-#顶栏。移动-顶部栏ul li ul {
-top:var(-MOX-header-height)；
-指针事件:全部；
-宽度:最大-内容；
-min-width:calc(100%-var(-MOX-header-height)*-1)；
+    #top-bar .mobile-top-bar ul li ul {
+        top: var(--mox-header-height);
+        pointer-events: all;
+        width: max-content;
+        min-width: calc(100% - var(--mox-header-height)* -1);
         display: grid;
         contain: layout;
         position: absolute;
@@ -3091,36 +3092,36 @@ min-width:calc(100%-var(-MOX-header-height)*-1)；
 
     #top-bar li {
         list-style: none;
-浮动:左；
-边距:0 0；
-padding:0 calc(var(-MOX-header-height)* 0.1)；
-height:calc(var(-MOX-header-height)* 1)；
-line-height:calc(var(-MOX-header-height)* 1)；
+        float: left;
+        margin: 0 0;
+        padding: 0 calc(var(--mox-header-height)* 0.1);
+        height: calc(var(--mox-header-height)* 1);
+        line-height: calc(var(--mox-header-height)* 1);
     }
      
-#顶级阿利酒吧{
-填充:1px 0.4em
-文字-装饰:无；
+    #top-bar li a {
+        padding: 1px 0.4em;
+        text-decoration: none;
     }
 
-#行动领域{
-宽度:-WebKit-fill-可用；
-右:0vw！重要；
-边距:1红色自动；
+    #action-area {
+        width: -webkit-fill-available;
+        right: 0vw !important;
+        margin: 1rem auto;
     }
 
-。wd-编辑器-工具栏-面板{
-位置:相对；
-宽度:90vw！重要；
-高度:max-content；
-底部填充:0雷姆！重要；
-显示:内嵌；
-保证金:0自动！重要；
+    .wd-editor-toolbar-panel {
+        position: relative;
+        width: 90vw !important;
+        height: max-content;
+        padding-bottom: 0rem !important;
+        display: inline;
+        margin: 0 auto !important;
     }
 
-。wd-编辑器-工具栏-面板分区{
-身高:2.6雷姆！重要；
-比例:0.9！重要；
+    .wd-editor-toolbar-panel div {
+        height: 2.6rem !important;
+        scale: 0.9 !important;
     }
 
     textarea {
@@ -3155,34 +3156,34 @@ line-height:calc(var(-MOX-header-height)* 1)；
         border: solid 2px var(--mox-layer-light-3);
         text-align: left;
         margin: 0 auto;
-位置:固定；
+        position: fixed;
     }
-#锁定信息{
-顶:0.4雷姆！重要；
-    }
-
-#页脚{
-文本对齐:居中；
+    #lock-info {
+        top: 0.4rem !important;
     }
 
-#页脚。选项{
-浮动:无；
+    #footer {
+        text-align: center;
     }
 
-#who-rated-page-area div
-显示:网格；
-网格-模板-列:重复(4，1fr)；
-对齐-项目:居中；
+    #footer .options {
+        float: none;
+    }
+
+    #who-rated-page-area div {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
     }
 
 
 }
 
-@媒体(最大宽度:675像素){
+@media (max-width: 675px) {
 
-桌子。form tbody tr TD:n-child(1){
-背景:透明！重要；
-字体大小:1雷姆；
+    table.form tbody tr td:nth-child(1) {
+        background: transparent !important;
+        font-size: 1rem;
     }
 
 }
@@ -3190,19 +3191,19 @@ line-height:calc(var(-MOX-header-height)* 1)；
 /* Wikidot Components */
 
 :root {
-- title-font: var( - mox-ui-font)！重要；
--五色:176，44，44！重要；
--四色:245，179，150！重要；
--三色:235，221，150！重要；
--双色:133，200，220！重要；
--单色:180，226，179！重要；
--link colour:var(-MOX-layer-light-1)！重要；
--bar colour:var(-MOX-theme-color)！重要；
--主尺寸:calc(100vw* 5 / 24 - 2em)！重要；
+    --title-font: var(--mox-ui-font)  !important;
+    --five-color: 176, 44, 44  !important;
+    --four-color: 245, 179, 150  !important;
+    --three-color: 235, 221, 150  !important;
+    --two-color: 133, 200, 220  !important;
+    --one-color: 180, 226, 179  !important;
+    --linkColour: var(--mox-layer-light-1)  !important;
+    --barColour: var(--mox-theme-color)  !important;
+    --main-size: calc(100vw* 5 / 24 - 2em)  !important;
 }
 
-。scp-图像-块{
-z指数:1；
+.scp-image-block {
+    z-index: 1;
 }
 
 img.image {
@@ -3239,7 +3240,7 @@ div.class-text {
 }
 
 .s-cell {
-动画：保存页面-字体大小1 0s向前3.5秒
+    font-size: 1.25rem;
     margin-top: -1.6rem;
     margin-bottom: -0.8rem;
     font-family: var(--mox-ui-font);
@@ -3267,34 +3268,34 @@ div.sideright > div.colorbars-container > div.colorbars {
 }
 
 .earthworm {
--蚯蚓-段-边框-颜色:var(-MOX-layer-light-2)；
+    --earthworm-segment-border-color: var(--mox-layer-light-2);
 }
 
-div . info-容器a .可折叠-块-链接:悬停{
-背景色:var( - mox-layer-light-2)！重要；
+div.info-container a.collapsible-block-link:hover {
+    background-color: var(--mox-layer-light-2) !important;
 }
 
-span . logical-link-custom . logical-link-link-true a:hover
-颜色:var( - barColour)！重要；
+span.logical-link-custom.logical-link-link-true a:hover {
+    color: var(--barColour) !important;
 }
 
-span . logic-link-custom . logical-link-link-true a {
-颜色:var( - linkColour)！重要；
+span.logical-link-custom.logical-link-link-true a {
+    color: var(--linkColour) !important;
 }
 
-。面板-容器-容器>。面板-容器{
-位置:相对；
-top:0%；
-左:0%；
-最小宽度:100%；
-高度:var(-main-size)；
-边距-顶部:0；
-左边距:0；
+.panel-container-container > .panel-container {
+    position: relative;
+    top: 0%;
+    left: 0%;
+    min-width: 100%;
+    height: var(--main-size);
+    margin-top: 0;
+    margin-left: 0;
 }
 
-。面板-容器-容器{
-位置:相对；
-高度:var(-main-size)；
+.panel-container-container {
+    position: relative;
+    height: var(--main-size);
 }
 
 /* Translation */
@@ -3302,68 +3303,68 @@ top:0%；
 /* MOX通过一些复杂的选择器，将部分尚未被翻译的Wikidot系统提示使用伪元素的形式进行翻译。部分文本实在无法被精确选择（如“Please Note”），因而不在这里列出。 */
 
 :root {
--MOX-page-Tags-text:' Tags '；
-- mox-rename-option-delete-text:'警告：这将从网站上永久删除此页面,并且无法恢复数据。你确定要这么做吗？；
--MOX-操作-区域-关闭-文本:'取消；
-- mox-show-version-text:'显示版本；
-- mox-show-source-text:'显示来源；
--MOX-Revert-version-text:' Revert '；
--MOX-谁-手表-page-p-text:'当此页面被更改或评论时,这些人将会得到通知。';
--混合氧化物-谁-手表-页-h1-文本:'谁看这一页；
-- mox-button-close-message-text:'关闭；
-- mox-orphaned-pages-h1-text:'孤儿页面；
-- mox-orphaned-pages-p-text:'下面是没有任何来自其他页面的链接的页面列表——至少没有由[[[页面名称]]]语法生成的内部链接。如果一个页面被列在这里,它不一定意味着有问题,因为可能有特殊的页面没有（像一些论坛页面不应该有)外来链接。不过,建议你不时查看一下这份清单。;
-- mox-draft-pages-h1-text:'草稿页；
-- mox-draft-pages-p-text:'下面是已保存草稿的页面列表。';
-- mox-wanted-pages-btn-text:'通缉页面列表；
-- mox-orphaned-pages-btn-text:'孤立页面列表；
-- mox-draft-pages-btn-text:'草稿页列表；
+    --mox-page-tags-text: 'Tags';
+    --mox-rename-option-delete-text: 'Warning: This will permanently remove this page from the website, and it will be impossible to recover the data. Are you sure you want to do this?';
+    --mox-action-area-close-text: 'Cancel';
+    --mox-show-version-text: 'Show version';
+    --mox-show-source-text: 'Show source';
+    --mox-revert-version-text: 'Revert';
+    --mox-who-watches-page-p-text: 'These people will be notified when this page is changed or commented on.';
+    --mox-who-watches-page-h1-text: 'Who watches this page';
+    --mox-button-close-message-text: 'Close';
+    --mox-orphaned-pages-h1-text: 'Orphaned pages';
+    --mox-orphaned-pages-p-text: 'Below is a list of pages that don\'t have any incoming links from other pages—at least no internal links generated by the [[[pagename]]] syntax. If a page is listed here, it doesn\'t necessarily mean there\'s a problem, as there may be special pages that don\'t have (and like some forum pages shouldn\'t have) incoming links. Still, it\'s recommended to check this list from time to time.';
+    --mox-draft-pages-h1-text: 'Draft pages';
+    --mox-draft-pages-p-text: 'Below is a list of pages that have saved drafts.';
+    --mox-wanted-pages-btn-text: 'Wanted pages list';
+    --mox-orphaned-pages-btn-text: 'Orphaned pages list';
+    --mox-draft-pages-btn-text: 'Draft pages list';
 }
 
 :root:lang(cn) {
-- mox-page-tags-text:'标签；
-- mox-rename-option-delete-text:'警告：这将会从网站上彻底移除此页面,并且不可能恢复数据。你确定要这么做吗?'；
--混合氧化物-操作-区域-关闭-文本: '取消；
-- mox-show-version-text:'查看版本；
-- mox-show-source-text:'查看源码；
-- mox-revert-version-text:'回档；
--混合氧化物-谁-手表-page-p-text:'当此页面有更改或被评论时,这些人将收到通知。';
--混合氧化物-谁-手表-页-h1-文本: '谁在关注此页面；
-- mox-button-close-message-text:'关闭；
-- mox-orphaned-pages-h1-text:'孤立页面；
-- mox-orphaned-pages-p-text:'以下是没有来自其他页面的任何传入链接的页面列表——至少没有由[[[页面名称]]]语法生成的内部链接。如果一个页面列在这里,并不一定意味着有什么问题,因为可能存在一些特殊页面,它们没有（并且像某些论坛页面那样也不应该有)传入链接。但仍然建议时不时查看此列表。';
-- mox-draft-pages-h1-text:'草稿页面；
-- mox-draft-pages-p-text:'以下是已经保存了草稿的页面列表。';
-- mox-wanted-pages-btn-text:'待建页面列表；
-- mox-orphaned-pages-btn-text:'孤立页面列表；
-- mox-draft-pages-btn-text:'草稿页面列表；
+    --mox-page-tags-text: '标签';
+    --mox-rename-option-delete-text: '警告：这将会从网站上彻底移除此页面，并且不可能恢复数据。你确定要这么做吗？';
+    --mox-action-area-close-text: '取消';
+    --mox-show-version-text: '查看版本';
+    --mox-show-source-text: '查看源码';
+    --mox-revert-version-text: '回档';
+    --mox-who-watches-page-p-text: '当此页面有更改或被评论时，这些人将收到通知。';
+    --mox-who-watches-page-h1-text: '谁在关注此页面';
+    --mox-button-close-message-text: '关闭';
+    --mox-orphaned-pages-h1-text: '孤立页面';
+    --mox-orphaned-pages-p-text: '以下是没有来自其他页面的任何传入链接的页面列表——至少没有由 [[[pagename]]] 语法生成的内部链接。如果一个页面列在这里，并不一定意味着有什么问题，因为可能存在一些特殊页面，它们没有（并且像某些论坛页面那样也不应该有）传入链接。但仍然建议时不时查看此列表。';
+    --mox-draft-pages-h1-text: '草稿页面';
+    --mox-draft-pages-p-text: '以下是已经保存了草稿的页面列表。';
+    --mox-wanted-pages-btn-text: '待建页面列表';
+    --mox-orphaned-pages-btn-text: '孤立页面列表';
+    --mox-draft-pages-btn-text: '草稿页面列表';
 }
 
 :root:lang(zh-Hant) {
-- mox-page-tags-text:'標籤；
-- mox-rename-option-delete-text:'警告：這將會從網站上徹底移除此頁面,並且不可能恢復數據。你確定要這麼做嗎?'；
--混合氧化物-操作-区域-关闭-文本: '取消；
-- mox-show-version-text:'查看版本；
-- mox-show-source-text:'查看源碼；
-- mox-revert-version-text:'回檔；
--MOX-谁-手表-page-p-text:'當此頁面有更改或被評論時,這些人將收到通知。';
--MOX-谁-手表-页-h1-文本: '誰在關注此頁面；
-- mox-button-close-message-text:'關閉；
-- mox-orphaned-pages-h1-text:'孤立頁面；
-- mox-orphaned-pages-p-text:'以下是沒有來自其他頁面的任何傳入鏈接的頁面列表——至少沒有由[[[页面名称]]]語法生成的內部鏈接。如果一個頁面列在這裡,並不一定意味着有什麼問題,因為可能存在一些特殊頁面,它們沒有（並且像某些論壇頁面那樣也不應該有)傳入鏈接。但仍然建議時不時查看此列表。';
-- mox-draft-pages-h1-text:'草稿頁面；
-- mox-draft-pages-p-text:'以下是已經保存了草稿的頁面列表。';
-- mox-wanted-pages-btn-text:'待建頁面列表；
-- mox-orphaned-pages-btn-text:'孤立頁面列表；
-- mox-draft-pages-btn-text:'草稿頁面列表；
+    --mox-page-tags-text: '標籤';
+    --mox-rename-option-delete-text: '警告：這將會從網站上徹底移除此頁面，並且不可能恢復數據。你確定要這麼做嗎？';
+    --mox-action-area-close-text: '取消';
+    --mox-show-version-text: '查看版本';
+    --mox-show-source-text: '查看源碼';
+    --mox-revert-version-text: '回檔';
+    --mox-who-watches-page-p-text: '當此頁面有更改或被評論時，這些人將收到通知。';
+    --mox-who-watches-page-h1-text: '誰在關注此頁面';
+    --mox-button-close-message-text: '關閉';
+    --mox-orphaned-pages-h1-text: '孤立頁面';
+    --mox-orphaned-pages-p-text: '以下是沒有來自其他頁面的任何傳入鏈接的頁面列表——至少沒有由 [[[pagename]]] 語法生成的內部鏈接。如果一個頁面列在這裡，並不一定意味着有什麼問題，因為可能存在一些特殊頁面，它們沒有（並且像某些論壇頁面那樣也不應該有）傳入鏈接。但仍然建議時不時查看此列表。';
+    --mox-draft-pages-h1-text: '草稿頁面';
+    --mox-draft-pages-p-text: '以下是已經保存了草稿的頁面列表。';
+    --mox-wanted-pages-btn-text: '待建頁面列表';
+    --mox-orphaned-pages-btn-text: '孤立頁面列表';
+    --mox-draft-pages-btn-text: '草稿頁面列表';
 }
 
 :root:lang(ja) {
--MOX-page-tags-text:'タグ'；
-- mox-rename-option-delete-text:'警告:この操作により、このページは完全に削除され、データを復元することはできません。本当に実行しますか?'；
--MOX-action-area-close-text:'キャンセル'；
--MOX-秀-版-文:'バージョンを表示；
--MOX-show-源-文:'ソースを表示；
+    --mox-page-tags-text: 'タグ';
+    --mox-rename-option-delete-text: '警告：この操作により、このページは完全に削除され、データを復元することはできません。本当に実行しますか？';
+    --mox-action-area-close-text: 'キャンセル';
+    --mox-show-version-text: 'バージョンを表示';
+    --mox-show-source-text: 'ソースを表示';
     --mox-revert-version-text: 'ロールバック';
     --mox-who-watches-page-p-text: 'このページが変更またはコメントされたときに通知を受け取る人。';
     --mox-who-watches-page-h1-text: 'このページをウォッチしている人';
@@ -3425,13 +3426,13 @@ a.btn.btn-default.button.button-close-message {
     font-size: 0;
 }
 
-a . BTN . BTN-默认. button . button-关闭-消息::之前{
-font-size:1 rem；
-内容:var(-MOX-button-close-message-text)；
+a.btn.btn-default.button.button-close-message::before {
+    font-size: 1rem;
+    content: var(--mox-button-close-message-text);
 }
 
-#main-content :is(一个#st-wanted-pages-button，一个#st-orphaned-pages-button，一个#st-draft-pages-button) {
-字体大小:0；
+#main-content :is(a#st-wanted-pages-button, a#st-orphaned-pages-button, a#st-draft-pages-button) {
+    font-size: 0;
 }
 
 #main-content a#st-wanted-pages-button::before {
@@ -3472,135 +3473,135 @@ div#st-action-area:not(:has(tt)) p:not(:has(tt)) {
 }
 
 div#st-action-area:not(:has(tt)) p:not(:has(tt))::before {
-font-size:1 rem；
-内容:var(-MOX-draft-pages-p-text)；
+    font-size: 1rem;
+    content: var(--mox-draft-pages-p-text);
 }
 
-div # ST-action-area:not(:has(TT))h1 {
-字体大小:0；
+div#st-action-area:not(:has(tt)) h1 {
+    font-size: 0;
 }
 
-div # ST-action-area:not(:has(TT))h1::after {
-font-size:2 rem；
-内容:var( - mox-draft-pages-h1-text)！重要；
+div#st-action-area:not(:has(tt)) h1::after {
+    font-size: 2rem;
+    content: var(--mox-draft-pages-h1-text) !important;
 }
 
-div # ST-action-area:has(div .招聘页面模块)h1 {
-font-size: 2rem！重要；
+div#st-action-area:has(div.wanted-pages-module) h1 {
+    font-size: 2rem !important;
 }
 
-div # ST-action-area:has(div .想要的页面模块)p {
-font-size: 1rem！重要；
+div#st-action-area:has(div.wanted-pages-module) p {
+    font-size: 1rem !important;
 }
 
-div # ST-action-area:has(div .wanted-pages-module)p::before {
-显示:无！重要；
+div#st-action-area:has(div.wanted-pages-module) p::before {
+    display: none !important;
 }
 
-div # ST-action-area:has(div .wanted-pages-module)h1::after {
-显示:无！重要；
+div#st-action-area:has(div.wanted-pages-module) h1::after {
+    display: none !important;
 }
 
 /* Saving Page... */
 
 :root:lang(cn) {
-- mox-saving-page-tips: ' a您的网络环境,或者维基多的服务器出现问题啊啊啊加载遮罩已自动移除,请您把编辑框的内容复制到安全的地方,然后刷新页面,重新开始编辑。';
+    --mox-saving-page-tips: '\a您的网络环境，或者Wikidot的服务器出现问题。\a\a加载遮罩已自动移除，请您把编辑框的内容复制到安全的地方，然后刷新页面，重新开始编辑。';
 }
 
 :root:lang(en) {
-- mox-saving-page-tips:'您的网络环境或维基多的服务器有问题a加载掩码已自动移除。请将编辑框中的内容复制到安全的地方,然后刷新页面重新开始编辑。;
+    --mox-saving-page-tips: '\aYour network environment, or Wikidot\'s server is having problems.\a\aThe loading mask has been automatically removed. Please copy the content of the edit box to a safe place, then refresh the page to start editing again.';
 }
 
 :root:lang(jp) {
--mox-saving-page-tips:'a您的网络环境或维基多服务器有问题A装载掩模被自动除去了。请将编辑框的内容复制到安全的位置,然后刷新页面重新开始编辑。' ;
+    --mox-saving-page-tips: '\aあなたのネットワーク環境、またはWikidotのサーバーが問題を抱えています。\a\aローディングマスクは自動的に除去されました。編集ボックスの内容を安全な場所にコピーし、ページをリフレッシュして編集を再開してください。';
 }
 
 iframe#odialog-shader-iframe {
-用户选择:无；
-指针事件:无；
+    user-select: none;
+    pointer-events: none;
 }
 
-正文:具有(第5部分).窗口.owait)div # odialog-shader {
-指针事件:无；
-用户选择:无；
+body:has(div.owindow.owait) div#odialog-shader {
+    pointer-events: none;
+    user-select: none;
 }
 
-正文:具有(第5部分).窗口.owait)div # odialog-shader {
-指针事件:无；
-用户选择:无；
-动画:保存页面-淡出0.25s前进3.5s
+body:has(div.owindow.owait) div#odialog-shader {
+    pointer-events: none;
+    user-select: none;
+    animation: savingpages-fadeout 0.25s forwards 3.5s;
 }
 
-@关键帧存储页面-淡出{
+@keyframes savingpages-fadeout {
     0% {
-不透明度:1；
+        opacity: 1;
     }
 
     100% {
-不透明度:0；
+        opacity: 0;
     }
 }
 
-@关键帧保存页面-fontsize0 {
+@keyframes savingpages-fontsize0 {
     0% {
-字体大小:1雷姆；
+        font-size: 1rem;
     }
 
     100% {
-字体大小:0雷姆；
+        font-size: 0rem;
     }
 }
 
 
-@关键帧保存页面-字体大小1 {
+@keyframes savingpages-fontsize1 {
     0% {
-字体大小:0rem；
+        font-size: 0rem;
     }
 
     100% {
-font-size:2 rem;
+        font-size: 2rem;
     }
 }
 
-@关键帧保存page-fontsize2 {
+@keyframes savingpages-fontsize2 {
     0% {
-字体大小:0雷姆；
+        font-size: 0rem;
     }
 
     100% {
-字体大小:1雷姆；
+        font-size: 1rem;
     }
 }
 
-@关键帧保存页面-窗口移动{
+@keyframes savingpages-windowmove {
     0% {
-转换：转换y(0vh)；
+        transform: translateY(0vh);
     }
 
     100% {
-转换：平移y(30vh)；
+        transform: translateY(30vh);
     }
 }
 
-div。o窗口。owait >。内容。模态体{
-字体大小:1雷姆；
-动画:保存页面-字体大小0 0s向前3.5秒
+div.owindow.owait>.content.modal-body {
+    font-size: 1rem;
+    animation: savingpages-fontsize0 0s forwards 3.5s;
 }
 
-第5部分.o窗口owait > .内容modal-body::before {
-内容:“:(”；
-字体大小:0雷姆；
-动画:保存页面-字体大小1 0s向前3.5秒
+div.owindow.owait>.content.modal-body::before {
+    content: ':(';
+    font-size: 0rem;
+    animation: savingpages-fontsize1 0s forwards 3.5s;
 }
 
-第5部分.o窗口owait > .内容modal-body::after {
-内容:var(-MOX-saving-page-tips)；
-空白:分隔空间；
-字体大小:0雷姆；
-文本对齐:左对齐；
-动画:保存页面-字体大小2 0s向前3.5秒
+div.owindow.owait>.content.modal-body::after {
+    content: var(--mox-saving-page-tips);
+    white-space: break-spaces;
+    font-size: 0rem;
+    text-align: left;
+    animation: savingpages-fontsize2 0s forwards 3.5s;
 }
 
-div.owindow.owait{
-动画：保存页面-窗口将0s向前移动3.5秒
+div.owindow.owait {
+    animation: savingpages-windowmove 0s forwards 3.5s
 }
